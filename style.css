@@ -1,0 +1,26 @@
+body{
+    background:#0f2027;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.foto{
+    width:150px;
+    border-radius:50%;
+}
+
+.redes a{
+    margin:10px;
+    text-decoration:none;
+    color:blue;
+}
